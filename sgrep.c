@@ -14,7 +14,7 @@
 #include "list.h"
 
 #define USAGE \
-    "Usage: sgrep [-c] [-h] [-n] [-q] [-B NUM] STR FILE, stupid."
+    "Usage: sgrep [-c] [-h] [-n] [-q] [-B NUM] STR FILE."
 
 static void
 usage(int status)
@@ -218,7 +218,7 @@ main(int argc, char *argv[])
     //printf("Debug point 1.\n");
 
     if (rc_lines(argv[optind + 1], argv[optind], instance, i) < 0){
-        mu_die("there was god damn error in reading and checking the lines.\n");
+        mu_die("Error in reading and checking the lines.\n");
     }
 
     //printf("Debug point 2.\n");
